@@ -1,5 +1,11 @@
 # Verification
 
+## December 29, 2026 catalog
+
+Goose CLI 1.57.0 passed the loopback test for Laser Blue, DeepSeek V4.1 Flash 1214 and Qwen4 35B-A3B. Each ID completed a streaming tool round trip. The test checks the context window and USD prices per token against the standard rates from the [Fortytwo catalog](https://platform.fortytwo.network/api/v1/public/catalog/models). Live inference and Desktop were not retested for this refresh.
+
+## Previous catalog
+
 Tested on 2 November 2026 using official Goose 1.57.0 CLI and Desktop releases on macOS arm64.
 
 | Check | Result |

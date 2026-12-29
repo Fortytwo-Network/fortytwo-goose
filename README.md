@@ -55,21 +55,23 @@ Desktop launched from Finder does not inherit a terminal's environment variables
 
 ## Select the model
 
-In Goose Desktop, choose **Fortytwo** and `qwen/qwen3.8-27b`. From the command line:
+In Goose Desktop, choose **Fortytwo** and `fortytwo/laser-blue`. From the command line:
 
 ```sh
-goose run --provider fortytwo --model qwen/qwen3.8-27b --text 'Say hello.'
+goose run --provider fortytwo --model fortytwo/laser-blue --text 'Say hello.'
 ```
 
-For interactive configuration, run `goose configure`, select **Configure Providers**, then **Fortytwo** and `qwen/qwen3.8-27b`.
+For interactive configuration, run `goose configure`, select **Configure Providers**, then **Fortytwo** and `fortytwo/laser-blue`.
 
 ## Models
 
 | Model ID | Name | Context (tokens) | Max output (tokens) | Input | Input price (USD / 1M tokens) | Output price (USD / 1M tokens) | Cached input price (USD / 1M tokens) |
 |---|---|---|---|---|---|---|---|
-| `qwen/qwen3.8-27b` | Qwen3.8 27B | 262,144 | 235,929 | text, image | 0.425 | 2.55 | 0.085 |
+| `fortytwo/laser-blue` | Laser Blue | 1,048,576 | 393,216 | text, image | 0.225 | 0.9 | 0.004 |
+| `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | 1,048,576 | 393,216 | text, image | 0.15 | 0.6 | 0.003 |
+| `qwen/qwen4-35b-a3b` | Qwen4 35B-A3B | 1,048,576 | 131,072 | text, image | 0.06 | 0.36 | 0.003 |
 
-Current models: [Models](https://docs.fortytwo.network/docs/models). Current prices: [Pricing](https://docs.fortytwo.network/docs/pricing).
+Prices are standard rates before promotions. Current models: [Models](https://docs.fortytwo.network/docs/models). Current prices: [Pricing](https://docs.fortytwo.network/docs/pricing).
 
 The JSON declares prices per token and uses a static model list. PNG and JPEG are documented image formats.
 
